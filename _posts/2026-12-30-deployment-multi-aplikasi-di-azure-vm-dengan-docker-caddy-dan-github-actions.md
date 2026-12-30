@@ -2,6 +2,7 @@
 layout: post
 title: Deployment Multi-Aplikasi di Azure VM dengan Docker, Caddy, dan GitHub Actions
 date: 2026-12-30 10:11 +0700
+mermaid: true
 ---
 # Deployment Multi-Aplikasi di Azure VM dengan Docker, Caddy, dan GitHub Actions
 
